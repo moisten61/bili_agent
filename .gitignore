@@ -1,0 +1,17 @@
+__pycache__/
+.env
+.venv
+*.egg-info
+temp
+data
+planner.db*
+samples/
+.vscode/
+.pytest_cache
+*.jsonl
+.worktrees/
+reference/
+# Dependencies
+node_modules/
+dist/
+public/

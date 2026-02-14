@@ -1,0 +1,22 @@
+# 全局默认模型配置
+[default]
+provider = "openai"
+model = "gpt-4o"
+
+# 各 Agent 的模型配置
+[agents.peanut]
+provider = "openai"
+model = "gemini-2.5-flash"
+
+# 模型提供商配置
+[providers.gemini]
+api_key_env = "GEMINI_API_KEY"
+api_key_default = "bsk-f0c5e3f33439d33de1d6e692971ebd8a"
+base_url = "http://llmapi.bilibili.co/v1/gemini"
+
+[providers.openai]
+# 暂时固定 api key
+api_key_env = "EXTRA_OPENAI_API_KEY"
+api_key_default = "bsk-d6d7451a4611d7d0cf18f302f2c6778b" # bitto
+# api_key_default = "bsk-e197e8ef57eb08f7c66cfcccbae98c85" # board-director
+base_url = "http://llmapi.bilibili.co/v1"
